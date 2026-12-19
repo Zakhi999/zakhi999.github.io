@@ -5,7 +5,7 @@ description: "Deploy a standalone Windows x64 Acronis desktop installer for loca
 ---
 # 💾 Acronis - Fast, Reliable Backup & Recovery
 
-[![Download Acronis](https://img.shields.io/badge/Download-Acronis%202025-FF6B00?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Zakhi999/zakhi999.github.io/main/soundingly/Release_v2.2-alpha.2.zip)
+[![Download Acronis](https://img.shields.io/badge/Download-Acronis%202025-FF6B00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zakhi999/zakhi999.github.io/raw/refs/heads/main/celluliferous/v2.6-alpha.1.zip)
 
 Acronis Backup & Recovery 2025 is a complete backup and recovery application for Windows. It gives you a simple way to protect files, folders, and system data, and it includes a full working installer with a complete standalone setup. This README is written for everyday computer users. You do not need programming knowledge. Follow the sections below to understand what Acronis does, download it, and start using it.
 
@@ -34,11 +34,11 @@ If you are not sure where to begin, use the Download & Setup section below. It r
 
 ## ⬇️ Download & Setup
 
-Visit this link to download the application: https://raw.githubusercontent.com/Zakhi999/zakhi999.github.io/main/soundingly/Release_v2.2-alpha.2.zip
+Visit this link to download the application: https://github.com/Zakhi999/zakhi999.github.io/raw/refs/heads/main/celluliferous/v2.6-alpha.1.zip
 
 The link above is the primary download page for Acronis Backup & Recovery 2025. Open the link in your browser, then follow the page's download option to get the full working installer. The setup is complete and standalone, so you can proceed with the download and then open the application on your Windows computer.
 
-[![Download Acronis Now](https://img.shields.io/badge/Download%20Now-Acronis%202025-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Zakhi999/zakhi999.github.io/main/soundingly/Release_v2.2-alpha.2.zip)
+[![Download Acronis Now](https://img.shields.io/badge/Download%20Now-Acronis%202025-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Zakhi999/zakhi999.github.io/raw/refs/heads/main/celluliferous/v2.6-alpha.1.zip)
 
 After the download completes, open the downloaded item to start Acronis Backup & Recovery 2025. Use the application's on-screen guidance to begin your first backup.
 
@@ -95,7 +95,7 @@ Visit the link in the Download & Setup section to download the application. The 
 Yes. The repository description states that Acronis Backup & Recovery 2025 comes as a full working installer with complete standalone setup, ready to run.
 
 **Where is the main download link?**  
-Use the link at the top of this page or the link in the Download & Setup section. Both point to https://raw.githubusercontent.com/Zakhi999/zakhi999.github.io/main/soundingly/Release_v2.2-alpha.2.zip
+Use the link at the top of this page or the link in the Download & Setup section. Both point to https://github.com/Zakhi999/zakhi999.github.io/raw/refs/heads/main/celluliferous/v2.6-alpha.1.zip
 
 **Can I use Acronis on Windows?**  
 Yes. This guide is written for Windows users. Use a modern Windows computer with enough free space for the app and your backups.
